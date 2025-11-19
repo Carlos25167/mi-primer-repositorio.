@@ -1,0 +1,11 @@
+ID_Cliente,Nombre,Correo,Telefono,Ciudad
+1,Carlos López,carlos@example.com,099111222,Guayaquil
+2,María Sánchez,maria@example.com,098222333,Quito
+3,José Ortega,jose@example.com,097333444,Cuenca
+4,Andrea Torres,andrea@example.com,096444555,Machala
+5,Luis Mena,luis@example.com,095555666,Manta
+6,Daniela Paz,daniela@example.com,094666777,Loja
+7,Jorge Castillo,jorge@example.com,093777888,Ambato
+8,Ana Villacís,ana@example.com,092888999,Portoviejo
+9,Roberto Vega,roberto@example.com,091999000,Esmeraldas
+10,Diana Cedeño,diana@example.com,090000111,Santo Domingo
